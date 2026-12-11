@@ -2,9 +2,9 @@
 # centopw/homebrew-tap/Casks/alloy-client.rb; the release workflow does this after every stable release.
 # Change this template and the script, never the copy in the tap by hand.
 cask "alloy-client" do
-  version "0.6.0"
-  sha256 arm:   "48f8ff2d2f81939e625396749b2d9cfe4225cecce56332a02e6bc4c68a3b98ba",
-         intel: "768494f904980710fdc5da24942b91d96f7b8086bd81ef1d576fbea440f6c7b4"
+  version "0.6.1"
+  sha256 arm:   "5611f8c3809e290ed77e32a98a80554915044fc1748ff48151802fcf4b0f7c8c",
+         intel: "d9cd6fbb78c3edc2a40038a12891f8c28021d4cdf9bcc01b8e917ebaf750953d"
 
   on_arm do
     url "https://github.com/centopw/alloy/releases/download/v#{version}/Alloy_#{version}_aarch64.dmg"
