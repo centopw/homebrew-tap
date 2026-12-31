@@ -30,12 +30,12 @@ cask "gokeys" do
   ]
 
   caveats <<~EOS
-    Mở goKeys sau khi cài và sau mỗi lần cập nhật: chưa mở thì chưa gõ được.
+    Cài hoặc cập nhật xong nhớ mở goKeys lên thì mới gõ được.
 
-    goKeys chưa đăng ký với Apple nên macOS có thể không cho mở. Vào
-    Cài đặt hệ thống > Quyền riêng tư & Bảo mật, kéo xuống dưới và bấm Vẫn mở.
+    Nếu macOS không cho mở: vào Cài đặt hệ thống > Quyền riêng tư & Bảo mật,
+    kéo xuống cuối rồi bấm Vẫn mở.
 
-    Open goKeys after installing and after every upgrade. If macOS refuses, use
+    Open goKeys after every install or upgrade. If macOS blocks it, go to
     System Settings > Privacy & Security > Open Anyway.
   EOS
 end
