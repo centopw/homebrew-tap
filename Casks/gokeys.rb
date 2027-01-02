@@ -1,8 +1,8 @@
 # Rendered from packaging/homebrew/gokeys.rb.in in centopw/gokeys by its Homebrew workflow.
 # Change that template, never the copy in the tap.
 cask "gokeys" do
-  version "0.3.3"
-  sha256 "c95a0ccf79f362cb2d01dbb4d1a882708ee444a604ef4b5fd0e77c6cd2ba0102"
+  version "0.3.4"
+  sha256 "1237d70501d772ba861c702405a96a88267e95926b0528effc455d6713027008"
 
   url "https://github.com/centopw/gokeys/releases/download/v#{version}/goKeys.dmg"
   name "goKeys"
